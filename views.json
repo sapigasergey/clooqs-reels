@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T02:34+03:00",
+  "updated": "2026-11-29T21:08+03:00",
   "items": {
     "Панк-коллаж": {
       "title": "Панк-коллаж",
       "date": "2026-10-08",
       "platforms": {
-        "YouTube": 100,
+        "YouTube": 101,
         "Instagram": 19,
         "TikTok": 276,
         "Facebook": 260,
@@ -13,10 +13,10 @@
         "Telegram": 3,
         "VK": 80
       },
-      "total": 748,
+      "total": 749,
       "day": "2026-11-29",
       "day_start_total": 747,
-      "delta": 1
+      "delta": 2
     },
     "Девушка на верблюде": {
       "title": "Девушка на верблюде",
