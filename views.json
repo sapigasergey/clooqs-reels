@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:08+03:00",
+  "updated": "2026-12-05T21:08+03:00",
   "items": {
     "Панк-коллаж": {
       "title": "Панк-коллаж",
@@ -7,16 +7,16 @@
       "platforms": {
         "YouTube": 103,
         "Instagram": 19,
-        "TikTok": 276,
+        "TikTok": 277,
         "Facebook": 260,
         "Threads": 10,
         "Telegram": 3,
         "VK": 80
       },
-      "total": 751,
-      "day": "2026-12-04",
+      "total": 752,
+      "day": "2026-12-05",
       "day_start_total": 751,
-      "delta": 0
+      "delta": 1
     },
     "Девушка на верблюде": {
       "title": "Девушка на верблюде",
@@ -30,7 +30,7 @@
         "Telegram": 3
       },
       "total": 744,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 744,
       "delta": 0
     },
@@ -46,7 +46,7 @@
         "Telegram": 3
       },
       "total": 1223,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 1223,
       "delta": 0
     },
@@ -55,17 +55,17 @@
       "date": "2026-10-05",
       "platforms": {
         "YouTube": 704,
-        "TikTok": 234,
+        "TikTok": 235,
         "Instagram": 153,
         "Facebook": 245,
         "Threads": 1,
         "Telegram": 3,
         "VK": 78
       },
-      "total": 1418,
-      "day": "2026-12-04",
+      "total": 1419,
+      "day": "2026-12-05",
       "day_start_total": 1418,
-      "delta": 0
+      "delta": 1
     },
     "Лето осень": {
       "title": "Лето осень",
@@ -80,7 +80,7 @@
         "VK": 51
       },
       "total": 1417,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 1417,
       "delta": 0
     },
@@ -97,7 +97,7 @@
         "VK": 48
       },
       "total": 923,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 923,
       "delta": 0
     },
@@ -114,7 +114,7 @@
         "VK": 37
       },
       "total": 1529,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 1529,
       "delta": 0
     },
@@ -131,7 +131,7 @@
         "VK": 58
       },
       "total": 865,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 865,
       "delta": 0
     },
@@ -146,7 +146,7 @@
         "VK": 228
       },
       "total": 738,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 738,
       "delta": 0
     },
@@ -163,7 +163,7 @@
         "VK": 43
       },
       "total": 1979,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 1979,
       "delta": 0
     },
@@ -180,7 +180,7 @@
         "VK": 32
       },
       "total": 1468,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 1468,
       "delta": 0
     },
@@ -197,7 +197,7 @@
         "VK": 57
       },
       "total": 506,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 506,
       "delta": 0
     },
@@ -213,7 +213,7 @@
         "Telegram": 5
       },
       "total": 741,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 741,
       "delta": 0
     },
@@ -229,7 +229,7 @@
         "VK": 103
       },
       "total": 2795,
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "day_start_total": 2795,
       "delta": 0
     }
