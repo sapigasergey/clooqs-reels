@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T21:08+03:00",
+  "updated": "2026-12-10T21:08+03:00",
   "items": {
     "Панк-коллаж": {
       "title": "Панк-коллаж",
       "date": "2026-10-08",
       "platforms": {
-        "YouTube": 103,
+        "YouTube": 104,
         "Instagram": 19,
         "TikTok": 278,
         "Facebook": 260,
@@ -13,9 +13,9 @@
         "Telegram": 3,
         "VK": 80
       },
-      "total": 753,
-      "day": "2026-12-09",
-      "day_start_total": 752,
+      "total": 754,
+      "day": "2026-12-10",
+      "day_start_total": 753,
       "delta": 1
     },
     "Девушка на верблюде": {
@@ -30,7 +30,7 @@
         "Telegram": 3
       },
       "total": 744,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 744,
       "delta": 0
     },
@@ -46,7 +46,7 @@
         "Telegram": 3
       },
       "total": 1223,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 1223,
       "delta": 0
     },
@@ -63,7 +63,7 @@
         "VK": 78
       },
       "total": 1419,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 1419,
       "delta": 0
     },
@@ -80,7 +80,7 @@
         "VK": 51
       },
       "total": 1417,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 1417,
       "delta": 0
     },
@@ -97,7 +97,7 @@
         "VK": 48
       },
       "total": 923,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 923,
       "delta": 0
     },
@@ -114,7 +114,7 @@
         "VK": 37
       },
       "total": 1530,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 1530,
       "delta": 0
     },
@@ -131,7 +131,7 @@
         "VK": 58
       },
       "total": 865,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 865,
       "delta": 0
     },
@@ -141,31 +141,31 @@
       "platforms": {
         "TikTok": 260,
         "Instagram": 157,
-        "YouTube": 90,
+        "YouTube": 91,
         "Threads": 2,
         "VK": 228
       },
-      "total": 737,
-      "day": "2026-12-09",
-      "day_start_total": 738,
-      "delta": -1
+      "total": 738,
+      "day": "2026-12-10",
+      "day_start_total": 737,
+      "delta": 1
     },
     "Подростки": {
       "title": "Подростки",
       "date": "2026-09-30",
       "platforms": {
         "YouTube": 1394,
-        "TikTok": 253,
+        "TikTok": 255,
         "Instagram": 74,
         "Threads": 1,
         "Facebook": 210,
         "Telegram": 4,
         "VK": 43
       },
-      "total": 1979,
-      "day": "2026-12-09",
+      "total": 1981,
+      "day": "2026-12-10",
       "day_start_total": 1979,
-      "delta": 0
+      "delta": 2
     },
     "Бали": {
       "title": "Бали",
@@ -180,7 +180,7 @@
         "VK": 32
       },
       "total": 1468,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 1468,
       "delta": 0
     },
@@ -189,33 +189,33 @@
       "date": "2026-09-28",
       "platforms": {
         "TikTok": 233,
-        "YouTube": 14,
+        "YouTube": 16,
         "Instagram": 24,
         "Facebook": 170,
         "Threads": 1,
         "Telegram": 5,
         "VK": 57
       },
-      "total": 504,
-      "day": "2026-12-09",
-      "day_start_total": 506,
-      "delta": -2
+      "total": 506,
+      "day": "2026-12-10",
+      "day_start_total": 504,
+      "delta": 2
     },
     "Крыша": {
       "title": "Крыша",
       "date": "2026-09-26",
       "platforms": {
         "Instagram": 24,
-        "YouTube": 204,
+        "YouTube": 205,
         "TikTok": 259,
         "Facebook": 246,
         "Threads": 2,
         "Telegram": 5
       },
-      "total": 740,
-      "day": "2026-12-09",
-      "day_start_total": 741,
-      "delta": -1
+      "total": 741,
+      "day": "2026-12-10",
+      "day_start_total": 740,
+      "delta": 1
     },
     "Лошадь": {
       "title": "Лошадь",
@@ -229,7 +229,7 @@
         "VK": 103
       },
       "total": 2795,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "day_start_total": 2795,
       "delta": 0
     }
