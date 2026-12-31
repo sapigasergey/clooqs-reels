@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:08+03:00",
+  "updated": "2026-12-31T21:08+03:00",
   "items": {
     "Панк-коллаж": {
       "title": "Панк-коллаж",
@@ -14,7 +14,7 @@
         "VK": 80
       },
       "total": 759,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 759,
       "delta": 0
     },
@@ -30,7 +30,7 @@
         "Telegram": 3
       },
       "total": 748,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 748,
       "delta": 0
     },
@@ -46,7 +46,7 @@
         "Telegram": 3
       },
       "total": 1224,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 1224,
       "delta": 0
     },
@@ -63,7 +63,7 @@
         "VK": 78
       },
       "total": 1419,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 1419,
       "delta": 0
     },
@@ -80,7 +80,7 @@
         "VK": 51
       },
       "total": 1418,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 1418,
       "delta": 0
     },
@@ -97,7 +97,7 @@
         "VK": 48
       },
       "total": 923,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 923,
       "delta": 0
     },
@@ -105,35 +105,15 @@
       "title": "Замок и туфли",
       "date": "2026-10-02",
       "platforms": {
-        "YouTube": 840,
-        "TikTok": 284,
-        "Instagram": 124,
         "Facebook": 243,
         "Threads": 0,
         "Telegram": 4,
         "VK": 37
       },
-      "total": 1532,
-      "day": "2026-12-30",
+      "total": 284,
+      "day": "2026-12-31",
       "day_start_total": 1532,
-      "delta": 0
-    },
-    "Восточный ролик": {
-      "title": "Восточный ролик",
-      "date": "2026-10-01",
-      "platforms": {
-        "YouTube": 257,
-        "TikTok": 258,
-        "Instagram": 22,
-        "Facebook": 264,
-        "Threads": 3,
-        "Telegram": 4,
-        "VK": 58
-      },
-      "total": 866,
-      "day": "2026-12-30",
-      "day_start_total": 866,
-      "delta": 0
+      "delta": -1248
     },
     "Крыша": {
       "title": "Крыша",
@@ -142,7 +122,7 @@
         "Telegram": 5
       },
       "total": 5,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 5,
       "delta": 0
     },
@@ -154,7 +134,7 @@
         "VK": 57
       },
       "total": 62,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 62,
       "delta": 0
     },
@@ -166,7 +146,7 @@
         "VK": 32
       },
       "total": 36,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 36,
       "delta": 0
     },
@@ -178,9 +158,21 @@
         "VK": 43
       },
       "total": 47,
-      "day": "2026-12-30",
-      "day_start_total": 258,
-      "delta": -211
+      "day": "2026-12-31",
+      "day_start_total": 47,
+      "delta": 0
+    },
+    "Восточный ролик": {
+      "title": "Восточный ролик",
+      "date": "2026-10-01",
+      "platforms": {
+        "Telegram": 4,
+        "VK": 58
+      },
+      "total": 62,
+      "day": "2026-12-31",
+      "day_start_total": 866,
+      "delta": -804
     },
     "Ретро скорпионс": {
       "title": "Ретро скорпионс",
@@ -189,7 +181,7 @@
         "VK": 228
       },
       "total": 228,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 228,
       "delta": 0
     },
@@ -200,7 +192,7 @@
         "VK": 103
       },
       "total": 103,
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "day_start_total": 103,
       "delta": 0
     }
