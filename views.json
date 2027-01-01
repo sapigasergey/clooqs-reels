@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:08+03:00",
+  "updated": "2027-01-01T21:08+03:00",
   "items": {
     "Панк-коллаж": {
       "title": "Панк-коллаж",
@@ -14,7 +14,7 @@
         "VK": 80
       },
       "total": 759,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 759,
       "delta": 0
     },
@@ -30,7 +30,7 @@
         "Telegram": 3
       },
       "total": 748,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 748,
       "delta": 0
     },
@@ -46,7 +46,7 @@
         "Telegram": 3
       },
       "total": 1224,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 1224,
       "delta": 0
     },
@@ -63,7 +63,7 @@
         "VK": 78
       },
       "total": 1419,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 1419,
       "delta": 0
     },
@@ -80,7 +80,7 @@
         "VK": 51
       },
       "total": 1418,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 1418,
       "delta": 0
     },
@@ -88,32 +88,15 @@
       "title": "Трико",
       "date": "2026-10-03",
       "platforms": {
-        "YouTube": 334,
-        "TikTok": 269,
-        "Instagram": 29,
         "Facebook": 237,
         "Threads": 2,
         "Telegram": 4,
         "VK": 48
       },
-      "total": 923,
-      "day": "2026-12-31",
+      "total": 291,
+      "day": "2027-01-01",
       "day_start_total": 923,
-      "delta": 0
-    },
-    "Замок и туфли": {
-      "title": "Замок и туфли",
-      "date": "2026-10-02",
-      "platforms": {
-        "Facebook": 243,
-        "Threads": 0,
-        "Telegram": 4,
-        "VK": 37
-      },
-      "total": 284,
-      "day": "2026-12-31",
-      "day_start_total": 1532,
-      "delta": -1248
+      "delta": -632
     },
     "Крыша": {
       "title": "Крыша",
@@ -122,7 +105,7 @@
         "Telegram": 5
       },
       "total": 5,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 5,
       "delta": 0
     },
@@ -134,7 +117,7 @@
         "VK": 57
       },
       "total": 62,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 62,
       "delta": 0
     },
@@ -146,7 +129,7 @@
         "VK": 32
       },
       "total": 36,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 36,
       "delta": 0
     },
@@ -158,7 +141,7 @@
         "VK": 43
       },
       "total": 47,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 47,
       "delta": 0
     },
@@ -170,9 +153,21 @@
         "VK": 58
       },
       "total": 62,
-      "day": "2026-12-31",
-      "day_start_total": 866,
-      "delta": -804
+      "day": "2027-01-01",
+      "day_start_total": 62,
+      "delta": 0
+    },
+    "Замок и туфли": {
+      "title": "Замок и туфли",
+      "date": "2026-10-02",
+      "platforms": {
+        "Telegram": 4,
+        "VK": 37
+      },
+      "total": 41,
+      "day": "2027-01-01",
+      "day_start_total": 284,
+      "delta": -243
     },
     "Ретро скорпионс": {
       "title": "Ретро скорпионс",
@@ -181,7 +176,7 @@
         "VK": 228
       },
       "total": 228,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 228,
       "delta": 0
     },
@@ -192,7 +187,7 @@
         "VK": 103
       },
       "total": 103,
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "day_start_total": 103,
       "delta": 0
     }
